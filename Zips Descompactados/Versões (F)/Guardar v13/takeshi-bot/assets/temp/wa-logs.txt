@@ -1,0 +1,1 @@
+{"level":50,"time":"2025-09-26T15:25:09.884Z","pid":11726,"hostname":"localhost","node":{"tag":"stream:error","attrs":{"code":"515"}},"msg":"stream errored out"}
